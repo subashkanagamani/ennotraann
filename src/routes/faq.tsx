@@ -9,7 +9,7 @@ const groups = [
     ["Why is this for more than children?", "Personal progress matters more when our wider community grows too. Ennotraan (என்நோற்றான்) welcomes children, parents, college students and working adults—each working on their own routines."],
     ["What does the child use, and what does the parent use?", "A child uses a physical board, paper habit sheet and space to write about the day. The parent alone uses the app for reviewing effort, recording points, tracking consistency and managing partner offers. The child does not need a phone or an account."],
     ["How do families choose routines?", "Parents can choose up to 12 suggested routines or create their own. The board stays visible and the family can adapt its daily practice to school and work schedules."],
-    ["Is Ennotraan (என்நோற்றான்) free?", "Ennotraan (என்நோற்றான்) is free for children. Adults—college students, parents and working professionals building their own habits—use a paid plan. Plan details will be shared at launch."],
+    ["Is Ennotraan (என்நோற்றான்) free?", "Yes. Ennotraan (என்நோற்றான்) is free for everyone—children, college students, parents and working professionals."],
     ["What happens when a child account turns into an adult account?", "There are no charges. When a child who started on Ennotraan (என்நோற்றான்) grows into an adult account, the move is free—no fees are charged for continuing their journey."],
   ]},
   { id: "privacy", title: "Privacy & family time", questions: [

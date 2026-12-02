@@ -63,7 +63,7 @@ function OurPromise() {
 
       <CtaBand
         title="A tool you can trust in your home."
-        body="Join free. Free for children, no data on your child, no catch."
+        body="Join free. Free for everyone, no data on your child, no catch."
       />
     </>
   );

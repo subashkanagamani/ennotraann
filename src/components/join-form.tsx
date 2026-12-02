@@ -36,7 +36,7 @@ export function JoinForm() {
           <p className="mt-3 text-muted-foreground">
             Ennotraan (என்நோற்றான்) is launching soon. Your details are with us, and someone from our
             team will reach out personally to welcome you in when we begin. Ennotraan (என்நோற்றான்) is free for
-            children; adult plans are paid.
+            everyone.
           </p>
         </motion.div>
       ) : (
@@ -89,11 +89,11 @@ export function JoinForm() {
             whileTap={{ scale: 0.98 }}
             className="mt-7 w-full rounded-full bg-primary px-6 py-4 text-base text-primary-foreground shadow-soft"
           >
-            Join free for children
+            Join free
           </motion.button>
           <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
             Ennotraan (என்நோற்றான்) is launching soon. By joining, you are only agreeing to be
-            contacted about the programme when we begin. It is free for children; adult plans are paid. We will never sell your information.
+            contacted about the programme when we begin. It is free for everyone. We will never sell your information.
           </p>
         </motion.form>
       )}
